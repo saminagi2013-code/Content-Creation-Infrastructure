@@ -29,7 +29,8 @@ out/
 *.pth
 *.ckpt
 *.safetensors
-voices/
+/voices/
+Workflows/*/voices/
 models/
 weights/
 
@@ -37,6 +38,11 @@ weights/
 assets/fonts/*.ttf
 assets/fonts/*.otf
 !assets/fonts/README.md
+# الخطوط المرفوعة مع المستودع (ترخيصها OFL ومسموح توزيعها)
+!assets/fonts/NotoNaskhArabic-Regular.ttf
+!assets/fonts/NotoNaskhArabic-Bold.ttf
+# عينات الأصوات المرفوعة مع بنك الأصول
+!assets/voices/*.mp3
 
 # ===== إعدادات محلية وأي أسرار =====
 .env

@@ -60,7 +60,8 @@
 | Noto Naskh Arabic | SIL Open Font License 1.1 | https://github.com/notofonts/arabic |
 | Noto Sans Arabic | SIL Open Font License 1.1 | https://github.com/notofonts/arabic |
 
-الخطوط مش محفوظة في المستودع، بتنزّلها بنفسك وتحطها في `assets/fonts/`.
+خط **Noto Naskh Arabic** (Regular و Bold) محفوظ فعلاً في `assets/fonts/` مع ملف ترخيصه `OFL.txt`،
+لأن رخصة SIL OFL 1.1 بتسمح بإعادة التوزيع مع نص الترخيص. أي خط تاني تجيبه، حطه في نفس المجلد.
 
 ## الموديلات (أوزان الموديل مش كود)
 

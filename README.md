@@ -13,6 +13,8 @@
 - **فيديوهات طويلة**: سكريبت مقسّم أقسام يتحول لفيديو أفقي بترجمة ناعمة (تقدر تشغلها وتطفيها).
 - **بوستات صور لفيسبوك**: مجموعة صور إعلانية بنص عربي مرسوم على الصورة، دفعة واحدة.
 - **تعليق صوتي عربي**: تحوّل أي نص مكتوب لصوت، من غير ما تدفع ولا ترفع نصك على خدمة مدفوعة.
+- **إعادة استخدام مقال**: مقال واحد يطلع منه 3 سكريبتات شورتس و5 بوستات فيسبوك، بموديل محلي على جهازك.
+- **بنك أصول**: مكان واحد للصور والأغلفة والأصوات والخطوط، مع فهرس بيتحدّث بأمر واحد.
 
 ---
 
@@ -39,11 +41,12 @@ Content-Creation-Infrastructure/
 ├── Audio/                 صوت، تعليق، تفريغ، تحسين جودة
 ├── Visuals/               صور، إزالة خلفية، معالجة
 ├── Video_Automation/      مونتاج، ترجمة، تصدير
-├── Workflows/             3 وصفات جاهزة تمشي عليها خطوة خطوة
+├── Workflows/             4 وصفات جاهزة تمشي عليها خطوة خطوة
 │   ├── 01_short_30s/      شورت 30 ثانية من نص
 │   ├── 02_long_video/     فيديو طويل من سكريبت
-│   └── 03_ad_images/      دفعة صور إعلانية
-└── assets/fonts/          تحط فيها الخط العربي اللي هيرسم النص
+│   ├── 03_ad_images/      دفعة صور إعلانية
+│   └── 04_repurpose/      مقال واحد يطلع 3 شورتس + 5 بوستات
+└── assets/                بنك الأصول: صور، أغلفة، أصوات، خطوط + INDEX.md اللي هيرسم النص
 ```
 
 | المجلد | فيه إيه بالتفصيل |
@@ -52,7 +55,8 @@ Content-Creation-Infrastructure/
 | [Audio](Audio/README.md) | Piper و edge-tts للتعليق الصوتي، faster-whisper و whisper.cpp للتفريغ، DeepFilterNet لتنقية الصوت، Audacity للتعديل اليدوي |
 | [Visuals](Visuals/README.md) | ComfyUI و Stable Diffusion WebUI و diffusers لتوليد الصور، rembg لإزالة الخلفية، Pillow و ImageMagick للمعالجة |
 | [Video_Automation](Video_Automation/README.md) | FFmpeg و MoviePy و auto-editor و LosslessCut و SubtitleEdit |
-| [Workflows](Workflows/README.md) | سكربتات جاهزة بتمشي لوحدها: شورت، فيديو طويل، صور إعلانية |
+| [Workflows](Workflows/README.md) | سكربتات جاهزة بتمشي لوحدها: شورت، فيديو طويل، صور إعلانية، إعادة استخدام مقال |
+| [assets](assets/INDEX.md) | بنك الأصول: صور إعلانية، أغلفة شورتس، عينات أصوات، خطوط عربية، وفهرس بيتحدّث بأمر واحد |
 
 ---
 
@@ -197,6 +201,8 @@ python 3_make_short.py --no-subs
 | شورت كامل | `python Workflows/01_short_30s/3_make_short.py` |
 | فيديو طويل | `python Workflows/02_long_video/make_long_video.py example_sections.txt` |
 | صور إعلانية بالجملة | `python Workflows/03_ad_images/make_ad_images.py` |
+| مقال يطلع شورتس وبوستات | `python Workflows/04_repurpose/repurpose.py --url "رابط المقال"` |
+| تسجيل ملف في بنك الأصول | `python assets/add_asset.py images/photo.png --note "صورة إعلان"` |
 | إزالة خلفية صورة | `rembg i photo.jpg out.png` |
 | قص أول 30 ثانية من فيديو | `ffmpeg -i in.mp4 -t 30 -c copy out.mp4` |
 | شيل السكتات من فيديو | `auto-editor input.mp4 --edit audio:-19dB` |

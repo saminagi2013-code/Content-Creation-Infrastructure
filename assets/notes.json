@@ -1,0 +1,14 @@
+{
+  "clips/README.md": "شرح مجلد المقاطع",
+  "covers/cover_sample_01.png": "غلاف شورت نموذجي: عنوان كبير + شريط لوني",
+  "covers/cover_sample_02.png": "غلاف شورت نموذجي: عنوان قصير",
+  "covers/cover_sample_03.png": "غلاف شورت نموذجي: أرقام عربية",
+  "fonts/NotoNaskhArabic-Bold.ttf": "نسخة عريضة من نفس الخط - OFL 1.1",
+  "fonts/NotoNaskhArabic-Regular.ttf": "خط عربي للرسم على الصور - OFL 1.1",
+  "fonts/OFL.txt": "ترخيص خط Noto Naskh Arabic",
+  "images/ad_sample_01.png": "نموذج إعلان من وصفة 03 (مش صورة ميزا الأصلية)",
+  "images/ad_sample_02.png": "نموذج إعلان من وصفة 03 (مش صورة ميزا الأصلية)",
+  "images/ad_sample_03.png": "نموذج إعلان من وصفة 03 (مش صورة ميزا الأصلية)",
+  "voices/edge_ar_EG_SalmaNeural.mp3": "صوت edge-tts المصري (محتاج إنترنت) - عينة اختيار",
+  "voices/piper_ar_JO_kareem_medium.mp3": "صوت Piper العربي (أوفلاين) - عينة اختيار"
+}
