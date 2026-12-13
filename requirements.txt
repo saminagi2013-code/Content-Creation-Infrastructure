@@ -1,0 +1,5 @@
+# الأدوات الخفيفة اللي السكربتات الجاهزة محتاجاها.
+# التثبيت: pip install -r requirements.txt
+pillow
+arabic-reshaper
+python-bidi

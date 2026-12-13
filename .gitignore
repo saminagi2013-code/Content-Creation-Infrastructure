@@ -1,0 +1,55 @@
+# ===== بايثون =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== مخرجات التشغيل (صوت وفيديو وترجمة) =====
+build/
+output/
+out/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.srt
+*.ass
+*.vtt
+
+# ===== موديلات وأوزان كبيرة (بتنزّل عند التشغيل، مش بتتحفظ في المستودع) =====
+*.onnx
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+voices/
+models/
+weights/
+
+# ===== خطوط (بتنزّل بنفسك) =====
+assets/fonts/*.ttf
+assets/fonts/*.otf
+!assets/fonts/README.md
+
+# ===== إعدادات محلية وأي أسرار =====
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+config.local.*
+
+# ===== نظام التشغيل والمحرر =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.log

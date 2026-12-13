@@ -1,0 +1,11 @@
+# كل الأدوات (تقيلة في الحجم، نزّلها بس لو هتستخدم الموديلات).
+# التثبيت: pip install -r requirements-full.txt
+-r requirements.txt
+piper-tts
+edge-tts
+faster-whisper
+trafilatura
+yt-dlp
+deepfilternet
+moviepy
+rembg[cpu,cli]
